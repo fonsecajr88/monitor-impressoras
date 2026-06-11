@@ -1,0 +1,5 @@
+192.168.1.50, Farmacia Central
+192.168.1.51, Posto Enfermagem 02
+192.168.1.52, Recepcao PS
+
+
